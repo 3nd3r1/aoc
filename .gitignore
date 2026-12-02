@@ -2,5 +2,6 @@
 **/o
 **/o.jar
 **/out.txt
+**/target/
 
 .direnv
