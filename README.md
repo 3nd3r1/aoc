@@ -4,7 +4,8 @@ I store my solutions to Advent of Code in this repository
 
 ## 2026
 
-Wooo happy christmas! This year will be a Rust year but trying to maximize iters.
+Wooo happy christmas! Started the year in Rust trying to max iters but got distracted and switched to OCaml.
+I love functional pipelines.
 
 ## 2025
 
