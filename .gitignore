@@ -3,5 +3,6 @@
 **/o.jar
 **/out.txt
 **/target/
+**/_build/
 
 .direnv
